@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 772 355" role="img" aria-labelledby="title desc">
+<title id="title">Vachagan Grigoryan</title>
+<desc id="desc">A portrait made of Unicode dots appears beside Vachagan’s work at EPAM Systems, NeoSymbian and MyGenX.</desc>
+<style>
+  .portrait { font: 16px "DejaVu Sans", "Segoe UI Symbol", sans-serif; fill: #adc5d7; }
+  .profile  { font: 15px ui-monospace, "DejaVu Sans Mono", monospace; fill: #d9e2ea; }
+  .name { fill: #83e3be; font-weight: bold; }
+  .rule { fill: #526777; }
+  @media (prefers-reduced-motion: no-preference) {
+    .line { animation: reveal .38s ease-out backwards; }
+    @keyframes reveal { from { opacity: 0; } to { opacity: 1; } }
+  }
+</style>
+<rect width="772" height="355" rx="9" fill="#10161d"/>
+<g class="portrait">
+  <text class="line" x="18" y="24" textLength="295.2" lengthAdjust="spacingAndGlyphs" style="animation-delay:0.00s">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⠀⡀⢀⠀⡄⠀⡀⢀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</text>
+  <text class="line" x="18" y="41" textLength="295.2" lengthAdjust="spacingAndGlyphs" style="animation-delay:0.06s">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠐⠐⠄⠄⠁⠀⢀⠀⠂⢀⠀⢂⠀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀</text>
+  <text class="line" x="18" y="58" textLength="295.2" lengthAdjust="spacingAndGlyphs" style="animation-delay:0.11s">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠐⠀⠁⠀⠈⠀⠈⠂⠄⠈⠀⠀⠄⡀⡈⠠⠀⠄⠑⠠⠀⠀⠀⠀⠀⠀⠀</text>
+  <text class="line" x="18" y="75" textLength="295.2" lengthAdjust="spacingAndGlyphs" style="animation-delay:0.17s">⠀⠀⠀⠀⠀⠀⠀⠀⠠⠁⠀⢀⢄⢆⡦⣖⢶⡳⣟⣽⡽⣕⣗⡷⣝⢶⢴⣀⠁⠁⠀⠀⠀⠀⠀⠀</text>
+  <text class="line" x="18" y="92" textLength="295.2" lengthAdjust="spacingAndGlyphs" style="animation-delay:0.22s">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡬⢕⢕⢏⣞⢵⡻⣝⣞⣞⢾⢵⣳⢽⢮⣳⡫⣞⢷⠀⠂⠀⠀⠀⠀⠀</text>
+  <text class="line" x="18" y="109" textLength="295.2" lengthAdjust="spacingAndGlyphs" style="animation-delay:0.28s">⠀⠀⠀⠀⠀⠠⢔⠀⠀⠬⡪⢕⢽⢜⡮⡯⣺⣳⣳⣻⢽⢽⣺⢽⣫⣞⢮⣳⢽⡂⠀⠡⠀⠀⠀⠀</text>
+  <text class="line" x="18" y="126" textLength="295.2" lengthAdjust="spacingAndGlyphs" style="animation-delay:0.33s">⠀⠀⢀⠠⠚⠀⢀⠀⠈⡎⡎⡕⢏⠷⢽⢽⢵⣳⣳⢯⢯⣳⣻⢽⣺⢮⢗⡧⣳⡣⠀⠈⢂⢀⠀⠀</text>
+  <text class="line" x="18" y="143" textLength="295.2" lengthAdjust="spacingAndGlyphs" style="animation-delay:0.39s">⠀⠀⠐⠠⡂⠌⡪⡂⢘⠜⠀⡠⡤⡤⣀⡀⠅⢗⢟⣽⡱⠋⠙⠉⠚⠙⠕⢯⣺⡒⠀⢀⠁⠀⠀⠀</text>
+  <text class="line" x="18" y="160" textLength="295.2" lengthAdjust="spacingAndGlyphs" style="animation-delay:0.44s">⠀⠀⡈⢐⠀⠅⢎⠆⠨⣺⢔⣀⢔⠤⡠⣞⡄⡘⣽⣞⡴⣐⢄⠉⡙⠪⢲⡱⣽⡂⠠⡣⡂⢸⡀⠀</text>
+  <text class="line" x="18" y="177" textLength="295.2" lengthAdjust="spacingAndGlyphs" style="animation-delay:0.49s">⠀⠀⠀⡀⠀⠈⠈⠀⢑⢕⢟⡮⣞⡽⣝⢞⠔⡨⣷⢕⡯⣞⡼⣜⡮⣗⣯⢯⢷⠀⡃⡪⢲⣺⠀⠀</text>
+  <text class="line" x="18" y="194" textLength="295.2" lengthAdjust="spacingAndGlyphs" style="animation-delay:0.55s">⠀⠀⠀⠀⠁⠂⠂⠄⠑⡸⡸⣪⢗⣯⡗⢇⢁⢮⣟⡕⡯⣳⢯⣗⣟⡷⡯⡯⣏⠀⠀⠂⠀⠈⠀⠀</text>
+  <text class="line" x="18" y="211" textLength="295.2" lengthAdjust="spacingAndGlyphs" style="animation-delay:0.60s">⠀⠀⠀⠀⠀⠀⠀⠠⠈⠢⢣⢯⢯⢞⡂⠁⠱⠽⡾⣹⢕⣷⣹⢮⢗⣟⢽⢮⠣⠀⠀⠀⠂⠁⠀⠀</text>
+  <text class="line" x="18" y="228" textLength="295.2" lengthAdjust="spacingAndGlyphs" style="animation-delay:0.66s">⠀⠀⠀⠀⠀⠀⠀⠀⢈⠌⡣⣳⠋⢂⠀⠂⠠⡬⣀⠀⠈⠘⠪⢯⡫⣞⡯⡣⠁⠀⠀⠀⠀⠀⠀⠀</text>
+  <text class="line" x="18" y="245" textLength="295.2" lengthAdjust="spacingAndGlyphs" style="animation-delay:0.71s">⠀⠀⠀⠀⠀⢀⣀⣀⢄⠨⠨⡸⠀⢏⢯⡫⡣⠓⠗⢗⡷⣖⡈⡹⡽⡑⡕⠕⠀⠄⠀⠀⠀⠀⠀⠀</text>
+  <text class="line" x="18" y="262" textLength="295.2" lengthAdjust="spacingAndGlyphs" style="animation-delay:0.77s">⣀⣤⡶⠟⠛⠋⣁⣀⢠⢀⠁⠄⠈⠄⠪⢝⢴⡡⡲⣪⢞⡫⢂⠈⢆⠪⠊⠠⠀⠈⡀⠀⠀⠀⠀⠀</text>
+  <text class="line" x="18" y="279" textLength="295.2" lengthAdjust="spacingAndGlyphs" style="animation-delay:0.82s">⢉⣠⣤⠶⠞⠛⠋⠀⠀⠀⢈⠀⠀⡁⠅⢐⠱⠩⢊⢒⠔⠊⡀⠂⠠⢈⠀⠈⢁⢀⢅⠀⠀⠀⠀⠀</text>
+  <text class="line" x="18" y="296" textLength="295.2" lengthAdjust="spacingAndGlyphs" style="animation-delay:0.88s">⠛⠁⢀⠠⠀⠄⠐⢀⢄⠠⢐⢐⢀⠀⠀⠂⠀⠁⠀⠀⠀⠀⠀⡀⠄⠂⠀⢀⠬⢊⠎⡄⡀⠀⠀⠀</text>
+  <text class="line" x="18" y="313" textLength="295.2" lengthAdjust="spacingAndGlyphs" style="animation-delay:0.94s">⠀⠄⠂⡀⡐⢠⢠⣮⢪⡱⢡⢪⢖⡵⣖⢖⢒⢐⢐⠄⡂⡂⡂⡂⠅⠁⠀⠕⠈⡎⠌⡪⡢⢑⠔⠄</text>
+  <text class="line" x="18" y="330" textLength="295.2" lengthAdjust="spacingAndGlyphs" style="animation-delay:0.99s">⠀⠀⠀⠀⠈⠀⠚⠛⠓⠯⠶⠬⣍⢍⣋⠂⡃⠑⠔⠑⡐⡐⢐⢠⠠⠠⠪⠁⠕⠅⠃⠃⠂⠁⠀⠀</text>
+</g>
+<g class="profile">
+  <text class="line name" x="340" y="58" style="animation-delay:0.68s">Vachagan Grigoryan</text>
+  <text class="line rule" x="340" y="75" style="animation-delay:0.78s">──────────────────</text>
+  <text class="line" x="340" y="109" style="animation-delay:0.98s">Yerevan, Armenia</text>
+  <text class="line" x="340" y="143" style="animation-delay:1.18s">Senior Software Developer · EPAM Systems</text>
+  <text class="line" x="340" y="160" style="animation-delay:1.28s">Healthcare APIs · Python, TypeScript, AWS</text>
+  <text class="line" x="340" y="194" style="animation-delay:1.48s">Founder · NeoSymbian</text>
+  <text class="line" x="340" y="211" style="animation-delay:1.58s">Symbian on the Pixel 3a XL</text>
+  <text class="line" x="340" y="228" style="animation-delay:1.68s">64-bit C++ kernel · Rust UI</text>
+  <text class="line" x="340" y="262" style="animation-delay:1.88s">Open source · MyGenX</text>
+  <text class="line" x="340" y="279" style="animation-delay:1.98s">FastQL · TypeWall · Imperator</text>
+</g>
+</svg>
