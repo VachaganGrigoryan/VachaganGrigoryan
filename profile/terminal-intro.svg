@@ -7,8 +7,8 @@
   .name { fill: #83e3be; font-weight: bold; }
   .rule { fill: #526777; }
   @media (prefers-reduced-motion: no-preference) {
-    .line { animation: reveal .38s ease-out backwards; }
-    @keyframes reveal { from { opacity: 0; } to { opacity: 1; } }
+    .line { animation: reveal 12s ease-in-out infinite backwards; }
+    @keyframes reveal { 0%, 96%, 100% { opacity: 0; } 4%, 88% { opacity: 1; } }
   }
 </style>
 <rect width="772" height="355" rx="9" fill="#10161d"/>
@@ -40,8 +40,6 @@
   <text class="line" x="340" y="143" style="animation-delay:1.18s">Senior Software Developer · EPAM Systems</text>
   <text class="line" x="340" y="160" style="animation-delay:1.28s">Healthcare APIs · Python, TypeScript, AWS</text>
   <text class="line" x="340" y="194" style="animation-delay:1.48s">Founder · NeoSymbian</text>
-  <text class="line" x="340" y="211" style="animation-delay:1.58s">Symbian on the Pixel 3a XL</text>
-  <text class="line" x="340" y="228" style="animation-delay:1.68s">64-bit C++ kernel · Rust UI</text>
   <text class="line" x="340" y="262" style="animation-delay:1.88s">Open source · MyGenX</text>
   <text class="line" x="340" y="279" style="animation-delay:1.98s">FastQL · TypeWall · Imperator</text>
 </g>
