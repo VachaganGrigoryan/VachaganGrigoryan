@@ -101,23 +101,22 @@
   },
   {
     "title": "Vogi",
-    "category": "Realtime chat and calling platform",
-    "description": "Realtime voice/chat platform: register, connect with other users, chat, send photos/video/voice messages, and make audio/video calls via WebRTC P2P, with an Android app integrated alongside the web app.",
-    "liveUrl": "https://chat.vachagan.dev",
+    "category": "Messenger for people, communities and teams",
+    "description": "Direct messages, groups, channels and 1:1 voice and video calls, organised by the spaces you belong to. One native Rust client for macOS, Windows, Linux, Android and the web, backed by Rust services I design, build and run. No ads, no trackers, and you can delete everything.",
+    "liveUrl": "https://vogi.am",
     "previewImageUrl": "https://raw.githubusercontent.com/VachaganGrigoryan/VachaganGrigoryan/blackway/profile/assets/vogi-preview.png",
     "repos": [
-      { "label": "API", "url": "https://github.com/VachaganGrigoryan/VoiceChat" },
-      { "label": "Frontend", "url": "https://github.com/VachaganGrigoryan/web-voice-chat" }
+      { "label": "Releases", "url": "https://github.com/VachaganGrigoryan/Vogi/releases" }
     ],
     "highlights": [
-      "Presence-based connections - users ping each other and connect only after acceptance",
-      "WebRTC P2P audio/video calls with TURN/coturn fallback",
-      "Redis-backed Socket.IO scaling for realtime messaging and presence",
-      "Media messages (photos, video, voice) via object storage and RabbitMQ background jobs",
-      "Companion Android app alongside the web client",
-      "Rust microservices backend in progress, wire-compatible with the web client and moving storage from MongoDB to PostgreSQL"
+      "One Rust codebase (Dioxus) ships to macOS, Windows, Linux, Android, an iOS test build and the web via wasm (app.vogi.am)",
+      "Six Rust services (gateway, identity, messaging, community, realtime, notify) on axum, tokio and sqlx with PostgreSQL, Redis and RabbitMQ",
+      "WebRTC 1:1 voice and video calls via libwebrtc, relayed through Cloudflare when a direct path is blocked",
+      "Spaces with channels, roles, moderation and an audit log; threads, polls and media in chats",
+      "Sign-in with email codes or passkeys; Android push through Firebase Cloud Messaging",
+      "vogi.am runs on Astro and a Cloudflare Worker that resolves the latest download per platform from GitHub Releases"
     ],
-    "techStack": ["Vite", "React", "TypeScript", "FastAPI", "Socket.IO", "MongoDB", "Redis", "RabbitMQ", "WebRTC"]
+    "techStack": ["Rust", "Dioxus", "WebAssembly", "axum", "tokio", "sqlx", "PostgreSQL", "Redis", "RabbitMQ", "WebRTC", "Astro", "Cloudflare Workers"]
   },
   {
     "title": "TiVi",
