@@ -104,7 +104,7 @@
     "category": "Messenger for people, communities and teams",
     "description": "Direct messages, groups, channels and 1:1 voice and video calls, organised by the spaces you belong to. One native Rust client for macOS, Windows, Linux, Android and the web, backed by Rust services I design, build and run. No ads, no trackers, and you can delete everything.",
     "liveUrl": "https://vogi.am",
-    "previewImageUrl": "https://raw.githubusercontent.com/VachaganGrigoryan/VachaganGrigoryan/blackway/profile/assets/vogi-preview.png",
+    "previewImageUrl": "https://raw.githubusercontent.com/VachaganGrigoryan/VachaganGrigoryan/blackway/profile/assets/vogi-hero.png",
     "repos": [
       { "label": "Releases", "url": "https://github.com/VachaganGrigoryan/Vogi/releases" }
     ],
