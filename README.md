@@ -67,7 +67,7 @@ rust     e32-rs SDK · neoui touch UI server + apps (Rust, Slint)
 ## ⣿⣷⣦⣄ 03 ─ Vogi ⠶⠶⠶⠶⠶⠶⠶⠶⠶⠶⠶⠶⠶⠶⠶⠶⠶⠶⠶⠶⠶
 `❯ vogi --about`
 
-<a href="https://vogi.am"><img src="profile/assets/vogi-preview.png" alt="Vogi on desktop and phone: the home feed, a direct message and a voice call" /></a>
+<a href="https://vogi.am"><img src="profile/assets/vogi-hero.png" alt="Vogi on desktop and phone: the home feed, a direct message and a voice call" /></a>
 
 **◉ [Vogi](https://vogi.am)** `● live · v0.2.0` · a messenger for people, communities and teams: direct messages, groups, channels and **1:1 voice and video calls**, organised by the spaces you belong to. No ads, no trackers, and you can delete everything. I design, build and run it; the servers are in Armenia.
 
@@ -82,6 +82,21 @@ site     Astro + Cloudflare Worker · latest downloads from GitHub Releases
 ✓ email codes + passkeys    ✓ spaces, roles, moderation   ✓ threads + polls
 ✓ Android push (FCM)        ✓ encrypted in transit        ✓ delete everything
 ```
+
+<a href="https://vogi.am"><img src="profile/assets/vogi-phones.png" alt="Vogi on phones: home, a direct message, a group poll, a space and a profile" /></a>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://vogi.am/download"><img src="profile/assets/vogi-desktop.png" alt="Vogi desktop app: a space with channels, groups and members" /></a>
+      <p align="center"><sub>Desktop · macOS, Windows, Linux</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://vogi.am/docs/calls"><img src="profile/assets/vogi-calls.png" alt="Vogi calls: incoming, voice and video" /></a>
+      <p align="center"><sub>1:1 voice and video calls · WebRTC</sub></p>
+    </td>
+  </tr>
+</table>
 
 `❯ brew install --cask vachagangrigoryan/tap/vogi`
 
